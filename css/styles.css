@@ -6,10 +6,13 @@ body{
 .content-1{
     font-size: 16px;
     font-style: Medium;
-    color: #434455;
+    color: #434455
     line-height: 1.5;
     letter-spacing: 0.02em;
 }
+
+
+
 
 .content-2 h3{
     font-weight: 500;
@@ -41,10 +44,25 @@ body{
 
 .back-1{
     background-color: #2E2F42;
+    width: 1440px;
+    height: 600px;
+    text-align: center;
+    
+}
+.title-1{
+    width: 496px;
+    height: 120px;
+    top: 260px;
+    left: 472px;
     text-align: center;
     color: #FFFFFF;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 56px;
+    line-height: 1.07;
+    letter-spacing: 0.02em;
+    margin:0 auto;
 }
-
 .back-2{
     background-color: #2E2F42;
 }
@@ -106,7 +124,23 @@ body{
 
 .no-bullets  {
     list-style: none;
+    display: flex;
+    gap: 32px;
+    top: 1248px;
+    justify-content: center;
 }
+.no-bullets-1{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+   
+}
+.no-bullets-2{
+    list-style: none;
+}
+
 
 
 nav ul li a {
@@ -121,4 +155,9 @@ address a{
 }
 address a:hover{
     color: #4D5AE5;
+}
+
+.content-3 img{
+    display: flex;
+    gap: 32px;
 }
